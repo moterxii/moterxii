@@ -8,12 +8,8 @@
 <!-- Profile Views & Socials -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=moterxii&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views" />
-  <a href="https://t.me/prou771" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="https://www.instagram.com/_xi_y" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+  <a href="https://t.me/prou771" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.instagram.com/_xi_y" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
@@ -32,9 +28,7 @@
 
 #### Core Languages & Frameworks
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,flutter,dart,flask,r,sqlite,git,github,vscode,idea&theme=dark" alt="Python, Java, Flutter, Dart, Flask, R, SQLite, Git, GitHub, VS Code, and IntelliJ IDEA" />
-  </a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,java,flutter,dart,flask,r,sqlite,git,github,vscode,idea&theme=dark" alt="Python, Java, Flutter, Dart, Flask, R, SQLite, Git, GitHub, VS Code, and IntelliJ IDEA" /></a>
 </p>
 
 #### Libraries & Ecosystem
@@ -68,8 +62,9 @@
 ### 📈 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=moterxii&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moterxii&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Most used programming languages" />
+  📊 <a href="https://github.com/moterxii">View GitHub profile and contributions</a>
+  &nbsp;·&nbsp;
+  💻 <a href="https://github.com/moterxii?tab=repositories">Browse repositories and languages</a>
 </p>
 
 <p align="center">
