@@ -1,12 +1,12 @@
-<!-- Animated Header -->
+<!-- Header Banner / Profile Intro -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Mujtaba%20Wsam%20(Motrex)&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20%26%20IT%20Student%20%7C%20Python%20%E2%80%A2%20Java%20%E2%80%A2%20Flutter%20Developer&descAlignY=62&descSize=16" width="100%" />
+  <img src="https://raw.githubusercontent.com/moterxii/moterxii/main/header.png" alt="Mujtaba Wsam Header" width="100%" />
 </p>
 
-<!-- Animated Typing Intro -->
+<!-- Animated Greeting & Typing Effect -->
 <p align="center">
   <a href="https://github.com/moterxii">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Mujtaba+(Motrex)+%F0%9F%91%8B;Python%2C+Java+%26+Flutter+Developer;Building+Health+Informatics+%26+Data+Apps;Focused+on+OOP%2C+Data+Structures+%26+Local+AI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Mujtaba+Wsam+%F0%9F%91%8B;Product-Minded+Developer;Python%2C+Java+%26+Flutter+Developer;Computer+Science+%26+IT+Student;Building+and+sharing+work+in+public" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,10 +25,11 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Science & Information Technology student focusing on **Health Informatics**, **Bioinformatics**, and **Software Engineering**.
-- 💻 Developing desktop, cross-platform, and web applications using **Python**, **Java**, and **Flutter**.
-- 📊 Building tools for **Exploratory Data Analysis (EDA)**, medical systems, and custom **Data Structures & OOP** architectures.
-- 🤖 Experimenting with **Local AI & Coding Models** via Ollama and modern AI-assisted dev workflows.
+- 🎓 **Computer Science & IT Student** at the University of Basrah focusing on **Health Informatics**, **Bioinformatics**, and **Software Engineering**.
+- 💻 Specialized in **Python**, **Java**, and cross-platform mobile & desktop development with **Flutter**.
+- 🚀 **Product-minded developer** building tools for **Exploratory Data Analysis (EDA)**, medical systems, and custom **OOP & Data Structures** architectures.
+- 🤖 Experimenting with **Local AI & Coding Models** via Ollama and modern AI-assisted development workflows.
+- 🌟 Believer in **building and sharing work in public**.
 
 ---
 
